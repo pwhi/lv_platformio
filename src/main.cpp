@@ -13,6 +13,7 @@
 #include "app_hal.h"
 
 #include "demos/lv_demos.h"
+#include <stdio.h>
 
 #ifdef ARDUINO
 #include <Arduino.h>
@@ -34,6 +35,9 @@ int main(void)
 	lv_init();
 
 	hal_setup();
+  
+  lv_log("Helllo %s\n", "World");
+  fflush(NULL); 
 
   lv_demo_widgets();
 
