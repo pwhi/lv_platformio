@@ -1,19 +1,8 @@
-/**
-  ******************************************************************************
-  * @file    main.c
-  * @author  Ac6
-  * @version V1.0
-  * @date    01-December-2013
-  * @brief   Default main function.
-  ******************************************************************************
-*/
-
 
 #include "lvgl.h"
 #include "app_hal.h"
-
-#include "demos/lv_demos.h"
 #include <stdio.h>
+#include "BasicWidget.h"
 
 #ifdef ARDUINO
 #include <Arduino.h>
@@ -21,7 +10,7 @@
 void setup() {
   lv_init();
   hal_setup();
-  lv_demo_widgets();
+  
 }
 
 void loop() {
@@ -36,10 +25,9 @@ int main(void)
 
 	hal_setup();
   
-  lv_log("Helllo %s\n", "World");
-  fflush(NULL); 
+  draw_basic_widget();
 
-  lv_demo_widgets();
+
 
 	hal_loop();
 }
